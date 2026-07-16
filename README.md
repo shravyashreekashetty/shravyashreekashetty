@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Shravyashree Shetty 👋
 
-<!--
-**shravyashreekashetty/shravyashreekashetty** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior Software Engineer working with Microsoft Power Platform.
 
-Here are some ideas to get you started:
+I use GitHub to document what I learn, share reusable components, and build a portfolio of Power Platform projects over time.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech Stack
+
+- Power Apps
+- Power Automate
+- Microsoft Dataverse
+- SharePoint Online
+
+## Certification
+
+- Microsoft Certified: Power Platform Fundamentals (PL-900)
+
+## Currently Exploring
+
+- Git & GitHub
+- Power Platform ALM
+- PowerBI
+- PCF Controls
+
+## Connect
+
+LinkedIn: www.linkedin.com/in/shravyashreekashetty
