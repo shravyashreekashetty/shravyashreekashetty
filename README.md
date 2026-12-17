@@ -14,6 +14,7 @@ I use GitHub to document what I learn, share reusable components, and build a po
 ## Certification
 
 - Microsoft Certified: Power Platform Fundamentals (PL-900)
+- Microsoft Certified: Azure Fundamentals (AZ-900)
 
 ## Currently Exploring
 
